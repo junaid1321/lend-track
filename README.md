@@ -1,5 +1,3 @@
-# lend-track
-A high-performance financial ledger system built with custom Data Structures (Binary Search Trees and Singly Linked Lists) to manage peer-to-peer loans, dynamic fine calculation, and debt transfers.
 # 💸 lend-track | Peer-to-Peer Debt & Transaction Ledger Engine
 
 A C++ Data Structures & Algorithms (DSA) project implementing a high-performance ledger engine to manage peer-to-peer money borrowing, lending, debt transfers, dynamic fine calculations, and active user management. 
